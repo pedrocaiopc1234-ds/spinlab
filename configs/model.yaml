@@ -1,0 +1,6 @@
+architecture: position_aware_transformer_cfr
+hidden_dim: 128
+hidden_layers: 3
+attention_heads: 4
+dropout: 0.1
+learning_rate: 0.0002

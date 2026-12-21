@@ -1,0 +1,25 @@
+episodes: 1000
+max_total_episodes: 5000
+seed: 7
+rollout_episodes: 32
+update_epochs: 4
+batch_size: 256
+gamma: 1.0
+clip_ratio: 0.2
+algorithm: sampled_mccfr
+cfr_sample_every: 16
+cfr_update_every: 32
+cfr_batch_size: 128
+cfr_update_epochs: 3
+cfr_buffer_size: 20000
+checkpoint_every: 100
+opponents: [previous_generation, equity]
+league_size: 6
+league_snapshot_every: 100
+equity_samples: 64
+plateau_eval_every: 500
+plateau_eval_tournaments: 10
+plateau_eval_seed: 777
+plateau_patience: 3
+plateau_min_improvement: 0.01
+validation_log_path: logs/validation_transformer_cfr_v2.csv

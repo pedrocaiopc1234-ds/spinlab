@@ -1,0 +1,9 @@
+players: 3
+starting_stack: 500
+small_blind: 5
+big_blind: 10
+ante: 0
+blind_schedule: [[0, 5, 10], [10, 10, 20], [20, 15, 30], [30, 25, 50]]
+hands_per_level: 10
+payouts: [0.7, 0.3, 0.0]
+max_hands: 500

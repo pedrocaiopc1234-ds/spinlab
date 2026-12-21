@@ -1,0 +1,3 @@
+Poker chip PNG assets (chips 1, 5, 10, 25, 50 and 100):
+Source: https://github.com/safe-acid/Playing-cards-assets
+License: CC0 1.0 Universal (public domain dedication).

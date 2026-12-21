@@ -1,0 +1,5 @@
+-e .
+pytest>=8
+numpy>=1.26
+# Optional rules reference / cross-check:
+# pokerkit>=0.7
